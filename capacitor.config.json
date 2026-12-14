@@ -1,0 +1,6 @@
+{
+  "appId": "com.mishkat.quran",
+  "appName": "مشكاة",
+  "webDir": "www",
+  "android": { "backgroundColor": "#07140f" }
+}
